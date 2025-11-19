@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impacto Ambiental y Sostenibilidad</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header>
+        <h1> Impacto Ambiental de Residuos Informáticos</h1>
+    </header>
+
+    <main>
+        <section class="impacto">
+            <h2>Contaminación por Residuos Informáticos</h2>
+            <p>
+                Los residuos informáticos tienen un gran impacto ambiental debido a la contaminación del suelo, agua y aire por los metales tóxicos que desprenden. El plomo y mercurio por ejemplo, son los más comunes.
+            </p>
+            <p>
+                Con el efecto invernadero, los residuos sueltan gases tóxicos que contaminan el medioambiente. Además, muchos de estos son incinerados y desechados, lo que contamina mucho más el aire.
+            </p>
+        </section>
+
+        <section class="informe">
+            <h2>📝 Informe de Propuestas Sostenibles</h2>
+            <div id="informe-contenido">
+                
+                <article>
+                    <h3>1. INTRODUCCIÓN</h3>
+                    <p>
+                        En nuestra vida diaria generamos cada vez más residuos, y muchas veces no somos conscientes del impacto que esto tiene en el medio ambiente y en nuestra propia calidad de vida. Una gestión inadecuada puede contaminar el suelo, el agua y el aire que respiramos. Por eso, es fundamental buscar formas más sostenibles de manejar nuestros desechos, basadas en la responsabilidad compartida y el cuidado del planeta que habitamos.
+                    </p>
+                </article>
+
+                <article class="medidas">
+                    <h3>2. MEDIDAS PROPUESTAS</h3>
+                    
+                    <div class="medida" id="medida-1">
+                        <h4>Fomentar la reducción y separación en la fuente</h4>
+                        <p>
+                            Promover que las personas clasifiquen los desechos en casa o en el lugar donde se generan, para facilitar su reciclaje y disminuir la cantidad que llega a los vertederos.
+                            <img src="https://ecologiapedia.com/wp-content/uploads/2024/06/La-Importancia-de-la-Reduccion-de-la-Fuente-en-la-Gestion-de-Residuos-650x445.jpg">
+                        </p>
+                    </div>
+
+                    <div class="medida" id="medida-2">
+                        <h4>Impulsar el reciclaje y la economía circular</h4>
+                        <p>
+                            Impulsar programas que conviertan los residuos en nuevos productos, reduzcan el uso de materias primas y generen beneficios.
+                        
+                            <img class="imagen" src="https://www.saica.com/assets/www/images/sustainable/circularEconomy_waste_recovery_cicle-es.png">
+                        </p>
+
+                    </div>
+
+                    <div class="medida" id="medida-3">
+                        <h4>Implementar tecnologías limpias y gestión responsable</h4>
+                        <p>
+                            Aplicar métodos sostenibles como el aprovechamiento de los residuos orgánicos para crear abono natural, la producción de biogás o el reciclaje avanzado, y garantizar un manejo responsable de los residuos peligrosos para cuidar la salud de las personas y proteger el medio ambiente.
+                            
+                            <img src="https://www.leonvet.es/imagenes/750/produccion-de-biogas-1527690614.png">
+                        </p>
+                    </div>
+                </article>
+            </div>
+            <button id="mostrar-ocultar">Ocultar Justificación</button>
+        </section>
+
+        <section class="empresa">
+            <h2>Únete a EcoProgram</h2>
+            <p>
+                Somos EcoProgram, una iniciativa local ubicada en Llodio/Laudio (Álava, País Vasco). Recogemos componentes informáticos, los reparamos y mejoramos para darles una segunda vida, fomentando el reciclaje y la economía circular.
+            </p>
+
+            <div class="acciones-container">
+                <article class="accion-caja">
+                    <h3>Hazte Socio/a</h3>
+                    <p>Forma parte de nuestra comunidad y ayúdanos a crecer. Recibirás información de nuestros avances y talleres.</p>
+                    <button class="btn-accion" id="btn-socio">Quiero ser socio</button>
+                </article>
+
+                <article class="accion-caja">
+                    <h3>Apóyanos con una Donación</h3>
+                    <p>Tu contribución va directa a la compra de herramientas y material para reparar más equipos.</p>
+                    
+                    <form action="https://www.paypal.com/donate" method="post" target="_blank">
+                        
+                        <input type="hidden" name="business" value="YOUR_PAYPAL_BUSINESS_ID">
+                        <input type="hidden" name="item_name" value="Donación para EcoProgram (Reciclaje Informático)">
+                        <input type="hidden" name="currency_code" value="EUR">
+                        
+                        <label for="cantidad-donar">Elige tu aportación (EUR):</label>
+                        <select id="cantidad-donar" name="amount">
+                            <option value="5">5 €</option>
+                            <option value="10">10 €</option>
+                            <option value="15">15 €</option>
+                            <option value="20">20 €</option>
+                            <option value="25">25 €</option>
+                            <option value="30">30 €</option>
+                            <option value="35">35 €</option>
+                            <option value="40">40 €</option>
+                            <option value="45">45 €</option>
+                            <option value="50">50 €</option>
+                        </select>
+                        <button type="submit" class="btn-donar">Donar con PayPal</button>
+                    </form>
+                </article>
+            </div>
+        </section>
+        </main>
+
+    <footer>
+        <p>&copy; EcoProgram - Gestión Sostenible de Residuos</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
